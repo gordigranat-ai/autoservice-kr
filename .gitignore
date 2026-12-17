@@ -1,0 +1,9 @@
+autoservice-javafx/target/
+autoservice-console/target/
+autoservice-console/exports/
+.env
+*.zip
+*.log
+.idea/
+*.iml
+.DS_Store
